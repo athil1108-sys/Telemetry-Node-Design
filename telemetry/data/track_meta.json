@@ -1,0 +1,63 @@
+{
+  "circuit": "Circuit de Spa-Francorchamps, Belgium",
+  "origin_lat": 50.4372,
+  "origin_lon": 5.9714,
+  "total_length_m": 7003.999547014259,
+  "imu_mount_tilt_deg": {
+    "roll": -3.0,
+    "pitch": 4.5,
+    "yaw": 1.5
+  },
+  "sf_line": {
+    "p1": [
+      -9.102357584043858,
+      11.922545299230332
+    ],
+    "p2": [
+      9.102357584043858,
+      -11.922545299230332
+    ]
+  },
+  "corners": [
+    {
+      "name": "T1 La Source",
+      "s_m": 455.3
+    },
+    {
+      "name": "T3-5 Eau Rouge/Raid",
+      "s_m": 1190.7
+    },
+    {
+      "name": "T7-9 Les Combes",
+      "s_m": 2486.4
+    },
+    {
+      "name": "T10 Bruxelles",
+      "s_m": 3081.8
+    },
+    {
+      "name": "T11 No-Name",
+      "s_m": 3396.9
+    },
+    {
+      "name": "T12 Pouhon",
+      "s_m": 3957.3
+    },
+    {
+      "name": "T13-14 Campus",
+      "s_m": 4622.6
+    },
+    {
+      "name": "T15 Stavelot",
+      "s_m": 5042.9
+    },
+    {
+      "name": "T17 Blanchimont",
+      "s_m": 5848.3
+    },
+    {
+      "name": "T19-20 Bus Stop",
+      "s_m": 6723.8
+    }
+  ]
+}
