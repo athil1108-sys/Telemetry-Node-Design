@@ -113,7 +113,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -3754,7 +3753,7 @@
 			(uuid "9b1a4b4e-67c0-4b6b-a04b-b74d3c10bd8f")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/athil/Downloads/436500400.stp"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/436500400.stp"
 			(offset
 				(xyz 0 0 -0.5)
 			)
@@ -6639,7 +6638,7 @@
 			(uuid "7592fe0f-f9bb-47bd-8ee1-1248ca8e881f")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/athil/Downloads/USB-C-SMD_TYPE-C-6PIN-2MD-073.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB-C-SMD_TYPE-C-6PIN-2MD-073.wrl"
 			(offset
 				(xyz 0 1.5 0)
 			)
